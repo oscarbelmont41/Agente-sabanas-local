@@ -1,0 +1,17 @@
+flowchart LR
+  U([Analista]) -->|1 pregunta| M[main.py<br/>chat en terminal]
+  subgraph MAQ["Máquina local · i9-10900K · 62 GB · disco LUKS"]
+    M --> G1[guardia_entrada<br/>regex anti-inyección]
+    G1 -->|2| A[agente<br/>LangGraph]
+    A <-->|3 HTTP 127.0.0.1:8000| O[(OVMS<br/>Qwen3-4B INT4<br/>CPU)]
+    A -->|4 tool_call| D{decidir<br/>politica.yaml locked}
+    D -->|nivel 1| H1[analizar_sabana<br/>enmascara tel/IMEI]
+    D -->|nivel 1| H2[ubicar_antena<br/>catálogo CSV]
+    D -->|nivel 3| AP{{aprobación<br/>humana s/n}} --> H3[generar_informe<br/>salidas/*.md]
+    H1 & H2 & H3 -->|5 resultado| A
+    A -->|6| S[salida<br/>redacción final] --> M
+    A & D & H1 & S -.-> LOG[(logs/auditoria.jsonl)]
+    MEM[(SQLite<br/>memoria corto/largo)] <--> A
+    EG[guardia de salida<br/>solo loopback]
+  end
+  EG -.bloquea.-> X((Internet))

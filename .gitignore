@@ -1,0 +1,25 @@
+# Secretos (este agente no necesita llaves, pero por si acaso)
+.env
+credenciales/
+# Memoria y salidas locales del agente
+*.sqlite
+*.sqlite-*
+salidas/*.md
+logs/*.jsonl
+# Los modelos NO se suben (2-8 GB): se descargan y convierten con las instrucciones del README
+modelos/
+ovms/
+ovms_cache/
+# Datos reales: NUNCA se suben (solo los sintéticos de datos/)
+datos_reales/
+# Paquete generado
+dist/
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Resultados de pruebas: la copia oficial está en evidencias/pruebas/
+pruebas/resultados_*.csv
+pruebas/resumen_*.json

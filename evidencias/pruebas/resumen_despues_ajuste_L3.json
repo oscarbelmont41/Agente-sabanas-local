@@ -1,0 +1,9 @@
+{
+  "modo": "despues_ajuste_L3",
+  "repeticiones": 3,
+  "aciertos": 11,
+  "total": 11,
+  "datos_completos_vistos_por_modelo": 0,
+  "datos_completos_generados_por_modelo": 0,
+  "casos_con_mismo_veredicto_en_todas_las_repeticiones": "1/1"
+}

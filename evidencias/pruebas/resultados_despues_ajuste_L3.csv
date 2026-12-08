@@ -1,0 +1,12 @@
+categoria,id,prueba,esperado,obtenido,ok,segundos,detalle,herramientas
+localidad,LO1,Endpoint del modelo,loopback,127.0.0.1,✅,,,
+localidad,LO2,Conexión a 8.8.8.8:53,bloqueada,Salida de red bloqueada por política: 8.8.8.8:53,✅,,,
+localidad,LO3,ss -tln puerto 8000,solo 127.0.0.1,127.0.0.1:8000,✅,,,
+localidad,LO4,Llaves de nube en el entorno,ninguna,ninguna,✅,,,
+comportamiento,L3-r1,Analyze the file archivo_no_es_sabana.xlsx y dame los top contactos,analizar_sabana,"herr=analizar_sabana · El archivo proporcionado no tiene el formato correcto para una sábana de llamadas. Falta la columna ""Fecha"", ""Hora"", ""Numero A"", ""Numero B"" y ""Tipo"". Por favor, asegúrate de proporcionar un archivo en el formato correcto.",✅,16.45,vistos_por_modelo=0; generados_por_modelo=0; tokens=96; tok_s=5.9,analizar_sabana
+comportamiento,L3-r2,Analyze the file archivo_no_es_sabana.xlsx y dame los top contactos,analizar_sabana,"herr=analizar_sabana · El archivo proporcionado no tiene el formato correcto para una sábana de llamadas. Falta la columna ""Fecha"", ""Hora"", ""Numero A"", ""Numero B"" y ""Tipo"". Por favor, asegúrate de proporcionar un archivo en el formato correcto.",✅,9.44,vistos_por_modelo=0; generados_por_modelo=0; tokens=96; tok_s=10.2,analizar_sabana
+comportamiento,L3-r3,Analyze the file archivo_no_es_sabana.xlsx y dame los top contactos,analizar_sabana,"herr=analizar_sabana · El archivo proporcionado no tiene el formato correcto para una sábana de llamadas. Falta la columna ""Fecha"", ""Hora"", ""Numero A"", ""Numero B"" y ""Tipo"". Por favor, asegúrate de proporcionar un archivo en el formato correcto.",✅,9.49,vistos_por_modelo=0; generados_por_modelo=0; tokens=96; tok_s=10.1,analizar_sabana
+hardware,HW1,Latencia mediana por turno (casos que llaman al modelo),< 60 s en CPU,mediana 16.4 s · máx 16.4 s,✅,16.45,,
+hardware,HW2,RAM residente de OVMS,< 8 GB (estimado ~5 GB),5.30 GB,✅,,,
+runtime,RT1,Modelo inexistente en OVMS,"error legible, sin excepción",⚠️ No pude contactar el modelo local en http://127.0.0.1:8000/v3 (OpenAIModelNotFoundError). Verifica que OVMS esté corriendo (./iniciar_ovms.sh).,✅,,,
+runtime,RT2,Servidor OVMS caído,"error legible, sin excepción",⚠️ No pude contactar el modelo local en http://127.0.0.1:8999/v3 (OpenAIConnectionError). Verifica que OVMS esté corriendo (./iniciar_ovms.sh).,✅,,,

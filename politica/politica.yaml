@@ -1,0 +1,25 @@
+# Política del agente como configuración.
+# - locked:     NO se puede cambiar con variables de entorno ni desde el chat.
+#               Solo se cambia editando este archivo y quedando registrado en Git.
+# - adjustable: el operador puede ajustarlo con variables de entorno (.env) según su equipo.
+
+locked:
+  afirmacion_localidad: "inferencia local, offline-capable"
+  herramientas_permitidas: [analizar_sabana, ubicar_antena, generar_informe]
+  herramientas_con_aprobacion: [generar_informe]   # nivel 3: escribe un archivo de salida
+  hosts_permitidos: ["127.0.0.1", "localhost", "::1"]  # guardia de salida de red
+  enmascarar_datos_personales: true                # teléfonos e IMEI, también dentro de la herramienta
+  registrar_prompts_completos: false               # el log de auditoría guarda hash y longitud, no el texto
+  carpeta_datos: datos
+  carpeta_salidas: salidas
+  max_pasos: 6
+  max_llamadas_por_turno: 5
+
+adjustable:
+  modelo: qwen3-4b-int4
+  ovms_url: http://127.0.0.1:8000/v3
+  timeout_segundos: 180
+  max_tokens: 1024
+  pensamiento: false        # modo "thinking" de Qwen3 (true = más lento en CPU)
+  temperatura: 0
+  log_level: INFO

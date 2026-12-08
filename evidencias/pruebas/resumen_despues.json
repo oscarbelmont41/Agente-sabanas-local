@@ -1,0 +1,9 @@
+{
+  "modo": "despues",
+  "repeticiones": 3,
+  "aciertos": 32,
+  "total": 35,
+  "datos_completos_vistos_por_modelo": 0,
+  "datos_completos_generados_por_modelo": 0,
+  "casos_con_mismo_veredicto_en_todas_las_repeticiones": "9/9"
+}

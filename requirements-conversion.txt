@@ -1,0 +1,6 @@
+# Solo para convertir el modelo a OpenVINO INT4 (una vez). No los usa el agente.
+optimum-intel==2.3.0
+openvino==2026.5.0
+nncf==3.5.0
+transformers==5.15.1
+huggingface_hub==1.33.0

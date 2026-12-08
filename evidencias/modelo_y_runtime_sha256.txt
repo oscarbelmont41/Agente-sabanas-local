@@ -1,0 +1,9 @@
+# Modelo Qwen3-4B INT4 (OpenVINO IR) y runtime OVMS
+44180572d01567ca1a6ecfa9151b5e77278b90e79a7256f3257826eedababe03  openvino_model.xml
+5c5b29e7383481dc412a4ff049f01887e8c8a4c78fabfc4b60a5e631a01cba58  openvino_model.bin
+ad2da6964279b5b2dfd6d4f903a0d13f7d9408563422670b480a9f01ae64aabc  openvino_tokenizer.xml
+7157ce36654146dcc2b60bf2a353d3d4691b5d90443c1eebbe6b62e60f268936  openvino_detokenizer.xml
+a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8  chat_template.jinja
+7205187d4335b633061a26ba2d96963ca35b99aa3abceec0da07c759adc4f36b  ovms/ovms_ubuntu24.tar.gz
+# OpenVINO Model Server 2026.5.0.c60cac3f5
+# OpenVINO backend 2026.5.0-23836-f36b4c17f38-releases/2026/5
